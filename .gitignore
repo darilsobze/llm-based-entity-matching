@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment — never commit real secrets
+.env
+
+# IDE / tool folders
+.idea/
+.vscode/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
